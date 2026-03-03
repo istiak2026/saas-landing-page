@@ -1,0 +1,100 @@
+// Navigation
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba($white, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: $shadow-sm;
+  z-index: $z-fixed;
+  padding: $spacing-md 0;
+  
+  .container {
+    @include flex-between;
+  }
+  
+  .nav-brand {
+    .logo {
+      font-size: $font-size-2xl;
+    }
+  }
+  
+  .nav-menu {
+    display: none;
+    @include flex-center;
+    gap: $spacing-xl;
+    list-style: none;
+    margin: 0;
+    
+    @include respond-to(md) {
+      display: flex;
+    }
+    
+    li {
+      margin: 0;
+    }
+    
+    a {
+      font-size: $font-size-base;
+      font-weight: $font-weight-medium;
+      color: $gray-700;
+      transition: color $transition-fast $transition-timing-ease;
+      
+      &:hover {
+        color: $primary;
+      }
+      
+      &.btn-nav {
+        padding: $spacing-sm $spacing-lg;
+        border-radius: $radius-full;
+        background: $gradient-primary;
+        color: $white;
+        
+        &:hover {
+          background: $primary-dark;
+          color: $white;
+        }
+      }
+    }
+  }
+}
+
+// Mobile menu toggle (hidden on desktop)
+.menu-toggle {
+  display: block;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: $spacing-sm;
+  
+  @include respond-to(md) {
+    display: none;
+  }
+  
+  .hamburger {
+    display: block;
+    width: 24px;
+    height: 2px;
+    background: $gray-700;
+    position: relative;
+    
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      width: 24px;
+      height: 2px;
+      background: $gray-700;
+      left: 0;
+    }
+    
+    &::before {
+      top: -8px;
+    }
+    
+    &::after {
+      bottom: -8px;
+    }
+  }
+}

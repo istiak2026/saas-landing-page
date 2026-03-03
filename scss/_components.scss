@@ -1,0 +1,197 @@
+// Buttons
+.btn {
+  @include button-base;
+}
+
+.btn-primary {
+  @include button-primary;
+}
+
+.btn-secondary {
+  @include button-secondary;
+}
+
+.btn-outline {
+  @include button-outline;
+}
+
+.btn-nav {
+  @include button-base;
+  padding: $spacing-sm $spacing-lg;
+  font-size: $font-size-sm;
+  background: $gradient-primary;
+  color: $white;
+  border-radius: $radius-full;
+  
+  &:hover {
+    background: $primary-dark;
+    transform: translateY(-1px);
+    box-shadow: $shadow-md;
+  }
+}
+
+// Cards
+.card {
+  @include card-base;
+}
+
+// Section titles
+.section-title {
+  font-size: $font-size-3xl;
+  font-weight: $font-weight-bold;
+  text-align: center;
+  margin-bottom: $spacing-sm;
+  color: $gray-900;
+  
+  @include respond-to(md) {
+    font-size: $font-size-4xl;
+  }
+}
+
+.section-subtitle {
+  font-size: $font-size-lg;
+  text-align: center;
+  color: $gray-600;
+  max-width: 600px;
+  margin: 0 auto $spacing-3xl;
+}
+
+// Logo
+.logo {
+  font-size: $font-size-2xl;
+  font-weight: $font-weight-bold;
+  background: $gradient-primary;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// Code block
+.code-block {
+  background: $gray-900;
+  border-radius: $radius-xl;
+  overflow: hidden;
+  box-shadow: $shadow-2xl;
+  
+  .code-header {
+    display: flex;
+    align-items: center;
+    padding: $spacing-md $spacing-lg;
+    background: $gray-800;
+    border-bottom: 1px solid $gray-700;
+    
+    .dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      margin-right: $spacing-sm;
+      
+      &.red {
+        background: #ef4444;
+      }
+      
+      &.yellow {
+        background: #f59e0b;
+      }
+      
+      &.green {
+        background: #10b981;
+      }
+    }
+    
+    .filename {
+      margin-left: $spacing-sm;
+      font-size: $font-size-sm;
+      color: $gray-400;
+      font-family: $font-family-mono;
+    }
+  }
+  
+  .code-content {
+    padding: $spacing-lg;
+    margin: 0;
+    
+    code {
+      background: transparent;
+      color: $gray-100;
+      font-family: $font-family-mono;
+      font-size: $font-size-sm;
+      line-height: $line-height-relaxed;
+    }
+  }
+}
+
+// Feature icon
+.feature-icon {
+  font-size: $font-size-4xl;
+  margin-bottom: $spacing-md;
+}
+
+// Popular badge
+.popular-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: $gradient-primary;
+  color: $white;
+  padding: $spacing-xs $spacing-lg;
+  border-radius: $radius-full;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-semibold;
+  box-shadow: $shadow-md;
+}
+
+// Form elements
+.form-group {
+  margin-bottom: $spacing-md;
+}
+
+input[type="email"],
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: $spacing-md $spacing-lg;
+  font-size: $font-size-base;
+  border: 2px solid $gray-300;
+  border-radius: $radius-lg;
+  background: $white;
+  color: $gray-700;
+  transition: border-color $transition-fast $transition-timing-ease,
+              box-shadow $transition-fast $transition-timing-ease;
+  
+  &::placeholder {
+    color: $gray-400;
+  }
+  
+  &:focus {
+    outline: none;
+    border-color: $primary;
+    box-shadow: 0 0 0 3px rgba($primary, 0.1);
+  }
+  
+  &:disabled {
+    background: $gray-100;
+    cursor: not-allowed;
+  }
+}
+
+// Price
+.price {
+  font-size: $font-size-5xl;
+  font-weight: $font-weight-bold;
+  background: $gradient-primary;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+// Stat number
+.stat-number {
+  font-size: $font-size-4xl;
+  font-weight: $font-weight-bold;
+  background: $gradient-primary;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

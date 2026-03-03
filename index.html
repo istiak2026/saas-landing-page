@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sassify - Modern Sass Landing Page</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo">Sassify</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact" class="btn-nav">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Build Faster with Sass</h1>
+                <p class="hero-subtitle">Transform your CSS workflow with powerful variables, mixins, and nesting. Create beautiful stylesheets with less code.</p>
+                <div class="hero-buttons">
+                    <a href="#features" class="btn btn-primary">Explore Features</a>
+                    <a href="https://sass-lang.com" target="_blank" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="code-block">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="filename">styles.scss</span>
+                    </div>
+                    <pre class="code-content"><code>$primary-color: #6366f1;
+$font-size: 16px;
+
+.button {
+  background: $primary-color;
+  padding: 12px 24px;
+  
+  &:hover {
+    background: darken($primary-color, 10%);
+  }
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Powerful Features</h2>
+            <p class="section-subtitle">Everything you need to write better CSS</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Variables</h3>
+                    <p>Store colors, fonts, and other values in variables for easy reuse and maintenance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3>Nesting</h3>
+                    <p>Nest your CSS selectors in a way that follows the same visual hierarchy of your HTML.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Mixins</h3>
+                    <p>Create reusable chunks of CSS with mixins for vendor prefixes and complex styles.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Partials & Import</h3>
+                    <p>Split your CSS into smaller, more manageable files with partials and @import.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧮</div>
+                    <h3>Operators</h3>
+                    <p>Use math operations in your CSS for calculations and dynamic values.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>Functions</h3>
+                    <p>Built-in and custom functions to manipulate colors, strings, and more.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="about-title">Why Choose Sass?</h2>
+                    <p class="about-description">Sass is the most mature, stable, and powerful professional grade CSS extension language in the world. It helps you write better code faster and maintain it more easily.</p>
+                    <ul class="about-list">
+                        <li>✓ Compatible with all versions of CSS</li>
+                        <li>✓ Completely free and open source</li>
+                        <li>✓ Huge community and ecosystem</li>
+                        <li>✓ Built with love by a huge community</li>
+                        <li>✓ Easy to learn and get started</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">14+</div>
+                        <div class="stat-label">Years Active</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">40M+</div>
+                        <div class="stat-label">Downloads/Week</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5K+</div>
+                        <div class="stat-label">Contributors</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">99%</div>
+                        <div class="stat-label">Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Simple Pricing</h2>
+            <p class="section-subtitle">Choose the plan that works for you</p>
+            <div class="pricing-grid">
+                <div class="pricing-card basic">
+                    <div class="pricing-header">
+                        <h3>Basic</h3>
+                        <div class="price">$0</div>
+                        <p>Forever free</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Core Sass features</li>
+                        <li>✓ Community support</li>
+                        <li>✓ Documentation access</li>
+                        <li>✓ Basic tutorials</li>
+                    </ul>
+                    <button class="btn btn-outline">Get Started</button>
+                </div>
+                <div class="pricing-card pro featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="price">$19</div>
+                        <p>per month</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ All Basic features</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Advanced tutorials</li>
+                        <li>✓ Code templates</li>
+                        <li>✓ Community access</li>
+                    </ul>
+                    <button class="btn btn-primary">Start Free Trial</button>
+                </div>
+                <div class="pricing-card enterprise">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">$99</div>
+                        <p>per month</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ All Pro features</li>
+                        <li>✓ Dedicated support</li>
+                        <li>✓ Custom integrations</li>
+                        <li>✓ Training sessions</li>
+                        <li>✓ SLA guarantee</li>
+                    </ul>
+                    <button class="btn btn-outline">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="section-title">Ready to Get Started?</h2>
+                <p class="section-subtitle">Join thousands of developers using Sass today</p>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="email" placeholder="Enter your email" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Subscribe to Newsletter</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo">Sassify</span>
+                    <p>Building the future of CSS, one stylesheet at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">GitHub</a></li>
+                        <li><a href="#">Discord</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sassify. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,74 @@
+// Footer
+.footer {
+  background: $gray-900;
+  color: $white;
+  padding: $spacing-4xl 0 $spacing-xl;
+  
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $spacing-3xl;
+    margin-bottom: $spacing-3xl;
+    
+    @include respond-to(md) {
+      grid-template-columns: 2fr repeat(3, 1fr);
+    }
+  }
+  
+  .footer-brand {
+    .logo {
+      font-size: $font-size-2xl;
+      margin-bottom: $spacing-md;
+      display: inline-block;
+    }
+    
+    p {
+      font-size: $font-size-base;
+      color: $gray-400;
+      line-height: $line-height-relaxed;
+      margin-bottom: 0;
+    }
+  }
+  
+  .footer-links {
+    h4 {
+      font-size: $font-size-base;
+      font-weight: $font-weight-semibold;
+      color: $white;
+      margin-bottom: $spacing-lg;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    
+    ul {
+      list-style: none;
+      margin: 0;
+      
+      li {
+        margin-bottom: $spacing-sm;
+        
+        a {
+          font-size: $font-size-sm;
+          color: $gray-400;
+          transition: color $transition-fast $transition-timing-ease;
+          
+          &:hover {
+            color: $white;
+          }
+        }
+      }
+    }
+  }
+  
+  .footer-bottom {
+    border-top: 1px solid $gray-700;
+    padding-top: $spacing-xl;
+    text-align: center;
+    
+    p {
+      font-size: $font-size-sm;
+      color: $gray-400;
+      margin: 0;
+    }
+  }
+}

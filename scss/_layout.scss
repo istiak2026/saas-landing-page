@@ -1,0 +1,173 @@
+// Container
+.container {
+  @include container;
+}
+
+// Section
+section {
+  padding: $spacing-5xl 0;
+}
+
+// Grid systems
+.grid {
+  display: grid;
+  gap: $spacing-lg;
+}
+
+.grid-2 {
+  @include grid-columns(2);
+}
+
+.grid-3 {
+  @include grid-columns(3);
+}
+
+.grid-4 {
+  @include grid-columns(4);
+}
+
+// Responsive grids
+@include respond-to(sm) {
+  .grid-sm-2 {
+    @include grid-columns(2);
+  }
+  
+  .grid-sm-3 {
+    @include grid-columns(3);
+  }
+}
+
+@include respond-to(md) {
+  .grid-md-2 {
+    @include grid-columns(2);
+  }
+  
+  .grid-md-3 {
+    @include grid-columns(3);
+  }
+  
+  .grid-md-4 {
+    @include grid-columns(4);
+  }
+}
+
+@include respond-to(lg) {
+  .grid-lg-2 {
+    @include grid-columns(2);
+  }
+  
+  .grid-lg-3 {
+    @include grid-columns(3);
+  }
+  
+  .grid-lg-4 {
+    @include grid-columns(4);
+  }
+}
+
+// Flex utilities
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  @include flex-center;
+}
+
+.flex-between {
+  @include flex-between;
+}
+
+.flex-column {
+  @include flex-column;
+}
+
+.flex-wrap {
+  @include flex-wrap;
+}
+
+// Alignment utilities
+.items-center {
+  align-items: center;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-end {
+  align-items: flex-end;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.justify-start {
+  justify-content: flex-start;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+// Gap utilities
+.gap-sm {
+  gap: $spacing-sm;
+}
+
+.gap-md {
+  gap: $spacing-md;
+}
+
+.gap-lg {
+  gap: $spacing-lg;
+}
+
+.gap-xl {
+  gap: $spacing-xl;
+}
+
+// Spacing utilities
+.mt-sm { margin-top: $spacing-sm; }
+.mt-md { margin-top: $spacing-md; }
+.mt-lg { margin-top: $spacing-lg; }
+.mt-xl { margin-top: $spacing-xl; }
+.mt-2xl { margin-top: $spacing-2xl; }
+
+.mb-sm { margin-bottom: $spacing-sm; }
+.mb-md { margin-bottom: $spacing-md; }
+.mb-lg { margin-bottom: $spacing-lg; }
+.mb-xl { margin-bottom: $spacing-xl; }
+.mb-2xl { margin-bottom: $spacing-2xl; }
+
+.pt-sm { padding-top: $spacing-sm; }
+.pt-md { padding-top: $spacing-md; }
+.pt-lg { padding-top: $spacing-lg; }
+.pt-xl { padding-top: $spacing-xl; }
+.pt-2xl { padding-top: $spacing-2xl; }
+.pt-3xl { padding-top: $spacing-3xl; }
+
+.pb-sm { padding-bottom: $spacing-sm; }
+.pb-md { padding-bottom: $spacing-md; }
+.pb-lg { padding-bottom: $spacing-lg; }
+.pb-xl { padding-bottom: $spacing-xl; }
+.pb-2xl { padding-bottom: $spacing-2xl; }
+.pb-3xl { padding-bottom: $spacing-3xl; }
+
+// Text alignment
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
